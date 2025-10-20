@@ -34,7 +34,7 @@
       "buildNumber": "6020"
     },
     "android": {
-      "edgeToEdgeEnabled": true,
+      "edgeToEdgeEnabled": false,
       "playStoreUrl": "https://play.google.com/store/apps/details?id=net.relisten.android",
       "intentFilters": [
         {
@@ -106,10 +106,10 @@
         "origin": false
       },
       "eas": {
-        "projectId": "3b18b7db-fdf8-4a2c-8c24-19e24a8fd3a8"
+        "projectId": "0b1e0d8f-8d97-4a50-9db6-cdf467aa54a0"
       }
     },
-    "owner": "relisten",
-    "newArchEnabled": true
+    "newArchEnabled": true,
+    "owner": "tberman333"
   }
 }
